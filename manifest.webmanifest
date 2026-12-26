@@ -1,0 +1,38 @@
+{
+ "name": "煩悩退散ひつじ弾幕",
+ "short_name": "煩悩退散",
+ "description": "煩悩を羊の弾幕で吹き飛ばして、年を越そう。富士山、京都、滋賀から背景を選べるお正月ゲーム。",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#34102f",
+ "theme_color": "#34102f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
